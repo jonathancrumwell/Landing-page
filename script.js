@@ -1,3 +1,7 @@
 const carousel = document.querySelector(".carousel");
 const prevBtn = document.querySelector('carousel-controls button[aria-label = "Previous"');
 const nextBtn = document.querySelector('carousel-controls button[aria-label = "Next"]');
+
+function scrollCarousel(direction){
+  
+}
