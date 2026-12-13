@@ -3,5 +3,6 @@ const prevBtn = document.querySelector('carousel-controls button[aria-label = "P
 const nextBtn = document.querySelector('carousel-controls button[aria-label = "Next"]');
 
 function scrollCarousel(direction){
-  
+  const card = carousel.querySelector(".card")
+  const
 }
