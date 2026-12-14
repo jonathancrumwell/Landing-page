@@ -6,6 +6,7 @@ function scrollCarousel(direction){
   const card = carousel.querySelector(".card")
   const step = card.offsetWidth + 24;
   carousel.scrollBy({
+    left: direction * step,
     
   })
 }
