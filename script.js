@@ -7,6 +7,6 @@ function scrollCarousel(direction){
   const step = card.offsetWidth + 24;
   carousel.scrollBy({
     left: direction * step,
-    
-  })
+    behavior: "smooth"
+  });
 }
