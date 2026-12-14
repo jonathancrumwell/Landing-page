@@ -5,5 +5,7 @@ const nextBtn = document.querySelector('carousel-controls button[aria-label = "N
 function scrollCarousel(direction){
   const card = carousel.querySelector(".card")
   const step = card.offsetWidth + 24;
-  
+  carousel.scrollBy({
+    
+  })
 }
