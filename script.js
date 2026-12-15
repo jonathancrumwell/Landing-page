@@ -3,7 +3,7 @@ const prevBtn = document.querySelector('.carousel-controls button[aria-label = "
 const nextBtn = document.querySelector('.carousel-controls button[aria-label = "Next"]');
 
 function scrollCarousel(direction){
-  const card = carousel.querySelector(".card")
+  const card = carousel.querySelector(".card");
   const step = card.offsetWidth + 24;
   carousel.scrollBy({
     left: direction * step,
