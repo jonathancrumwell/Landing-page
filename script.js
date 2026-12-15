@@ -10,3 +10,5 @@ function scrollCarousel(direction){
     behavior: "smooth"
   });
 }
+prevBtn.addEventListener("click", () => scrollCarousel(-1));
+nextBtn.addEventListener("click")
