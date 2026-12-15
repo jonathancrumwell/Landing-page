@@ -11,4 +11,4 @@ function scrollCarousel(direction){
   });
 }
 prevBtn.addEventListener("click", () => scrollCarousel(-1));
-nextBtn.addEventListener("click")
+nextBtn.addEventListener("click", () => scrollCarousel(1));
