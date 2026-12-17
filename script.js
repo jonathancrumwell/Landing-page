@@ -12,7 +12,16 @@ function updateActiveLink(){
   })
 
   //The footer is too short to reach that line, so check for the page bottom
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+  if (atBottom) current = sections.length - 1;
+
+  navLinks.forEach((link, i) => link.classList.toggle("active", i === current));
 }
+
+window.addEventListener("scroll", updateActiveLink, {passive: true});
+window.addEventListener("resize", updateActiveLink);
+window.addEventListener("load", updateActiveLink);
+updateActiveLink();
 
 //Script for the Carousel controls
 const carousel = document.querySelector(".carousel");
