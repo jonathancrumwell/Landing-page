@@ -1,4 +1,6 @@
 //Navbar: Highlight the link for the section currently in view
+const navLinks = document.querySelectorAll(".navbar_wrap .nav a");
+const sections = 
 
 //Script for the Carousel controls
 const carousel = document.querySelector(".carousel");
