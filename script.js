@@ -1,3 +1,5 @@
+//Navbar: Highlight the link for the section currently in view
+
 //Script for the Carousel controls
 const carousel = document.querySelector(".carousel");
 const prevBtn = document.querySelector('.carousel-controls button[aria-label = "Previous"]');
