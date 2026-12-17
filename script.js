@@ -1,3 +1,4 @@
+//Script for the Carousel controls
 const carousel = document.querySelector(".carousel");
 const prevBtn = document.querySelector('.carousel-controls button[aria-label = "Previous"]');
 const nextBtn = document.querySelector('.carousel-controls button[aria-label = "Next"]');
@@ -12,3 +13,4 @@ function scrollCarousel(direction){
 }
 prevBtn.addEventListener("click", () => scrollCarousel(-1));
 nextBtn.addEventListener("click", () => scrollCarousel(1));
+
