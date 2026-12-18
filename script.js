@@ -43,3 +43,20 @@ nextBtn.addEventListener("click", () => scrollCarousel(1));
 const addBtn = document.querySelector(".add-btn");
 const wishBtn = document.querySelector(".add-wishlist");
 const PRODUCT_ID = "maren-lounge-chair";
+
+//Local storage can be blocked (private mode etc) so every access is guarded
+function load(key, fallback){
+  try{
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) fallback;
+  }
+  catch {
+    return fallback;
+  }
+}
+function save(key, value){
+  try{
+    localStorage.setItem(key, JSON.stringify(value));
+  }
+  catch{}
+}
