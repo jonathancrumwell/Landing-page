@@ -48,7 +48,7 @@ const PRODUCT_ID = "maren-lounge-chair";
 function load(key, fallback){
   try{
     const raw = localStorage.getItem(key);
-    return raw ? JSON.parse(raw) fallback;
+    return raw ? JSON.parse(raw) : fallback;
   }
   catch {
     return fallback;
@@ -60,3 +60,14 @@ function save(key, value){
   }
   catch{}
 }
+//Add to cart: store the quantity, flash a confirmation, then restore the label
+const cart = load("cart", {});
+const addLabel = addBtn.textContent.trim();
+let addTimer;
+addBtn.addEventListener("click", () => {
+  cart[PRODUCT_ID] = (cart[PRODUCT_ID] || 0) + 1;
+  save("cart", cart);
+  addBtn.textContent = ADDED TO CART (${cart[PRODUCT_ID]});
+  clearTimeout(addTimer);
+  addTimer = setTimeout(() => {addBtn.textContent = addLabel;}, 2000);
+});
