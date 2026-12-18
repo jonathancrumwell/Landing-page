@@ -39,3 +39,7 @@ function scrollCarousel(direction){
 prevBtn.addEventListener("click", () => scrollCarousel(-1));
 nextBtn.addEventListener("click", () => scrollCarousel(1));
 
+//Script for Add to cart and Wishlist
+const addBtn = document.querySelector(".add-btn");
+const wishBtn = document.querySelector(".add-wishlist");
+const PRODUCT_ID = "maren-lounge-chair";
