@@ -475,3 +475,13 @@ img{
 .add-wishlist[aria-pressed=true]{
   color: var(--accent);
 }
+
+/*Media queries: for more responsiveness*/
+/*Tablets and below: stack the two column sections*/
+@media (max-width: 900px) {
+  .hero,
+  .shop,
+  .process {
+    grid-template-columns: 1fr;
+  }
+}
