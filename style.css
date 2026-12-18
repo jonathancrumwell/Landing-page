@@ -472,3 +472,6 @@ img{
   font-family: var(--serif);
   font-weight: 400;
 }
+.add-wishlist[aria-pressed=true]{
+  color: var(--accent);
+}
