@@ -73,4 +73,4 @@ addBtn.addEventListener("click", () => {
 });
 //Wishlist: toggle saved / not saved, remembered between visits
 const wishLabel = wishBtn.textContent.trim();
-let
+let wishlist = load("wishlist", []);
