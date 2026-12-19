@@ -67,7 +67,10 @@ let addTimer;
 addBtn.addEventListener("click", () => {
   cart[PRODUCT_ID] = (cart[PRODUCT_ID] || 0) + 1;
   save("cart", cart);
-  addBtn.textContent = ADDED TO CART (${cart[PRODUCT_ID]});
+  addBtn.textContent = `ADDED TO CART (${cart[PRODUCT_ID]})`;
   clearTimeout(addTimer);
   addTimer = setTimeout(() => {addBtn.textContent = addLabel;}, 2000);
 });
+//Wishlist: toggle saved / not saved, remembered between visits
+const wishLabel = wishBtn.textContent.trim();
+let
