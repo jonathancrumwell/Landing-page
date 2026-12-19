@@ -83,3 +83,4 @@ wishBtn.addEventListener("click", () => {wishlist = wishlist.includes(PRODUCT_ID
   save("wishlist", wishlist);
   renderWishlist();
 })
+renderWishlist();
