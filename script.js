@@ -77,5 +77,5 @@ let wishlist = load("wishlist", []);
 function renderWishlist(){
   const saved = wishlist.includes(PRODUCT_ID);
   wishBtn.setAttribute("aria-pressed", saved);
-  
+  wishBtn.textContent = saved ? "SAVED TO WISHLIST" : wishLabel;
 }
