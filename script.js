@@ -79,3 +79,6 @@ function renderWishlist(){
   wishBtn.setAttribute("aria-pressed", saved);
   wishBtn.textContent = saved ? "SAVED TO WISHLIST" : wishLabel;
 }
+wishBtn.addEventListener("click", () => {wishlist = wishlist.includes(PRODUCT_ID) ? wishlist.filter(id => id !== PRODUCT_ID) : [...wishlist, PRODUCT_ID];
+  
+})
